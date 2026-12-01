@@ -1,0 +1,27 @@
+[project]
+name = "NutsMind_COMFYUI_Production_nodes"
+version = "1.0.1"
+description = "Production nodes for ComfyUI: prompt sheets from CSV, a model-free quality gate, .cube LUT grading and provenance sidecars."
+authors = [{ name = "nutsmind", email = "nutsmind@proton.me" }]
+license = { text = "GPL-3.0-or-later" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/nutsmind"
+Repository = "https://github.com/nutsmind/NutsMind_COMFYUI_Production_nodes"
+
+[tool.comfy]
+PublisherId = "nutsmind"
+DisplayName = "NutsMind_COMFYUI_Production_nodes"
+Icon = "https://raw.githubusercontent.com/nutsmind/NutsMind_COMFYUI_Production_nodes/main/docs/images/registry-icon.png"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--import-mode=importlib"
